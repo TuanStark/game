@@ -1,0 +1,25 @@
+{
+  "name": "picklepop-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PicklePop! (Smash & Dink) - 3D Stylized Casual Pickleball & Badminton Multiplayer Game",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "tsx watch server/index.ts",
+    "dev:all": "tsx server/index.ts & vite",
+    "build": "tsc --noEmit && vite build && tsc -p tsconfig.server.json",
+    "start": "node dist-server/server/index.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.174.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.174.0",
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}
